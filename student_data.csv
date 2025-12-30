@@ -1,0 +1,11 @@
+StudentID,Name,Age,Grade,MathScore,EnglishScore
+101,John,16,10,85,78
+102,Jane,17,11,90,82
+103,Bob,16,10,,75
+104,Alice,17,11,88,
+105,Tom,16,10,95,92
+106,Emma,17,11,100,98
+107,Bob,16,10,,75
+108,Liam,18,12,120,85
+109,Olivia,17,11,85,88
+110,Mia,16,10,30,40
